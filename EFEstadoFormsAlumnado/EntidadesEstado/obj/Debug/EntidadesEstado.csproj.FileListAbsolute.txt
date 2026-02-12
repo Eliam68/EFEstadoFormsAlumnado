@@ -1,0 +1,2 @@
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\EntidadesEstado\obj\Debug\EntidadesEstado.csproj.AssemblyReference.cache
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\EntidadesEstado\obj\Debug\EntidadesEstado.csproj.CoreCompileInputs.cache

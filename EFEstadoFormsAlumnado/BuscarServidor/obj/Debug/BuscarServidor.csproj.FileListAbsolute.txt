@@ -1,0 +1,42 @@
+C:\Users\maria\Desktop\Trabajando\Modulos\Acceso Datos\03Alojamientos\03AlojamientosConLinQ\BuscarServidor\bin\Debug\BuscarServidor.dll
+C:\Users\maria\Desktop\Trabajando\Modulos\Acceso Datos\03Alojamientos\03AlojamientosConLinQ\BuscarServidor\bin\Debug\BuscarServidor.pdb
+C:\Users\maria\Desktop\Trabajando\Modulos\Acceso Datos\03Alojamientos\03AlojamientosConLinQ\BuscarServidor\obj\Debug\BuscarServidor.csproj.AssemblyReference.cache
+C:\Users\maria\Desktop\Trabajando\Modulos\Acceso Datos\03Alojamientos\03AlojamientosConLinQ\BuscarServidor\obj\Debug\BuscarServidor.csproj.CoreCompileInputs.cache
+C:\Users\maria\Desktop\Trabajando\Modulos\Acceso Datos\03Alojamientos\03AlojamientosConLinQ\BuscarServidor\obj\Debug\BuscarServidor.dll
+C:\Users\maria\Desktop\Trabajando\Modulos\Acceso Datos\03Alojamientos\03AlojamientosConLinQ\BuscarServidor\obj\Debug\BuscarServidor.pdb
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\BuscarServidor.dll
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\BuscarServidor.pdb
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\Entidades.dll
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\EntityFramework.dll
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\Entidades.pdb
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\Entidades.dll.config
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\EntityFramework.xml
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarServidor.csproj.AssemblyReference.cache
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarServidor.csproj.CoreCompileInputs.cache
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarSe.37B74EBB.Up2Date
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarServidor.dll
+C:\Users\maite\Documents\DAM\segundo_dam\Acceso a datos\2.trimestre\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarServidor.pdb
+D:\Acceso a Datos\maite\EFEstadoFormsAlumnado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\BuscarServidor.dll
+D:\Acceso a Datos\maite\EFEstadoFormsAlumnado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\BuscarServidor.pdb
+D:\Acceso a Datos\maite\EFEstadoFormsAlumnado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\Entidades.dll
+D:\Acceso a Datos\maite\EFEstadoFormsAlumnado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\EntityFramework.dll
+D:\Acceso a Datos\maite\EFEstadoFormsAlumnado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\Entidades.pdb
+D:\Acceso a Datos\maite\EFEstadoFormsAlumnado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\Entidades.dll.config
+D:\Acceso a Datos\maite\EFEstadoFormsAlumnado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\EntityFramework.xml
+D:\Acceso a Datos\maite\EFEstadoFormsAlumnado\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarServidor.csproj.AssemblyReference.cache
+D:\Acceso a Datos\maite\EFEstadoFormsAlumnado\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarServidor.csproj.CoreCompileInputs.cache
+D:\Acceso a Datos\maite\EFEstadoFormsAlumnado\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarSe.37B74EBB.Up2Date
+D:\Acceso a Datos\maite\EFEstadoFormsAlumnado\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarServidor.dll
+D:\Acceso a Datos\maite\EFEstadoFormsAlumnado\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarServidor.pdb
+D:\Acceso a Datos\maite\prueba\resultado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\BuscarServidor.dll
+D:\Acceso a Datos\maite\prueba\resultado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\BuscarServidor.pdb
+D:\Acceso a Datos\maite\prueba\resultado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\Entidades.dll
+D:\Acceso a Datos\maite\prueba\resultado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\EntityFramework.dll
+D:\Acceso a Datos\maite\prueba\resultado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\Entidades.pdb
+D:\Acceso a Datos\maite\prueba\resultado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\Entidades.dll.config
+D:\Acceso a Datos\maite\prueba\resultado\EFEstadoFormsAlumnado\BuscarServidor\bin\Debug\EntityFramework.xml
+D:\Acceso a Datos\maite\prueba\resultado\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarServidor.csproj.AssemblyReference.cache
+D:\Acceso a Datos\maite\prueba\resultado\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarServidor.csproj.CoreCompileInputs.cache
+D:\Acceso a Datos\maite\prueba\resultado\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarSe.37B74EBB.Up2Date
+D:\Acceso a Datos\maite\prueba\resultado\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarServidor.dll
+D:\Acceso a Datos\maite\prueba\resultado\EFEstadoFormsAlumnado\BuscarServidor\obj\Debug\BuscarServidor.pdb

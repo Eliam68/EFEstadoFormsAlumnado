@@ -1,0 +1,48 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using BuscarServidor;
+using Entidades;
+
+namespace CapaDatos
+{
+
+    public static class Gestion
+
+    {
+        static string baseDatos = "Estado"; // Nombre de la base de datos 
+        static string servidor = MiServidor.Servidor(out string errores);
+        static string modelo = "res://*/Model.csdl|res://*/Model.ssdl|res://*/Model.msl"; // Nombre del Modelo concreto de nuestra base de datos 
+
+
+        static string cadenaConexion = $@"metadata={modelo};provider=System.Data.SqlClient;provider connection string=""data source={servidor};initial catalog={baseDatos};integrated security=True;encrypt=True;trustservercertificate=True;MultipleActiveResultSets=True;App=EntityFramework""";
+       
+        private static EstadoEntities contexto = new EstadoEntities(cadenaConexion); // Modificar el constructor de EstadoEntities y los nombres de la Base de datos, modelo, …
+
+        public static List<Provincia> ObtenerProvincias()
+        {
+            return contexto.Provincias.OrderBy(p => p.Nombre).ToList();
+        }
+
+        public static List<Localidade> ObtenerLocalidades()
+        {
+            return contexto.Localidades.OrderBy(h => h.NumHab >= 0).OrderBy(l => l.Nombre).ToList();
+        }
+
+        public static List<Localidade> ObtenerLocalidadesAbandonadasPorIdProvincia(string idProvincia)
+        {
+            if (string.IsNullOrEmpty(idProvincia) || idProvincia == "")
+                return contexto.Localidades
+                    .Where(l => l.NumHab == 0 || l.NumHab == null)
+                    .OrderBy(l => l.Nombre)
+                    .ToList();
+            else
+            {
+                return contexto.Localidades
+                 .Where(l => l.Provincia.Id == idProvincia).Where(l => l.NumHab == 0 || l.NumHab == null)
+                 .OrderBy(l => l.Nombre)
+                 .ToList();
+            }
+        }
+    }
+}

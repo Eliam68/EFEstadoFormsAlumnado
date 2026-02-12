@@ -1,0 +1,566 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|c:\\users\\maite\\documents\\dam\\segundo_dam\\acceso a datos\\2.trimestre\\efestadoformsalumnado\\capadatos\\gestionprovincias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\gestionprovincias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\frmaltalocalidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmaltalocalidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\entidades\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:entidades\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\frmaltalocalidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmaltalocalidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\entidades\\localidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:entidades\\localidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F32EA2A6-0B15-4994-B261-AA1C4C879770}|BuscarServidor\\BuscarServidor.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\buscarservidor\\miservidor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F32EA2A6-0B15-4994-B261-AA1C4C879770}|BuscarServidor\\BuscarServidor.csproj|solutionrelative:buscarservidor\\miservidor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|BuscarServidor||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|CapaDatos||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Entidades||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Formularios||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\frmabandonadas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmabandonadas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\frmabandonadas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmabandonadas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\frmconsultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmconsultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\frmborrarlocalidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmborrarlocalidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\frmborrarlocalidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmborrarlocalidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\entidades\\provincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:entidades\\provincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\frmprovincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmprovincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\frmprovincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmprovincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\frmconsultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmconsultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\capadatos\\model.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\model.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\capadatos\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\capadatos\\model.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\model.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\capadatos\\model.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\model.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\capadatos\\model.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\model.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\capadatos\\model.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\model.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\entidades\\model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:entidades\\model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\entidades\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:entidades\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\entidades\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:entidades\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\capadatos\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\formularios\\frmconsultas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmconsultas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Model1.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:Entidades\\Model1.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GestionProvincias.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\GestionProvincias.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\GestionProvincias.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\GestionProvincias.cs",
+              "RelativeToolTip": "CapaDatos\\GestionProvincias.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwBMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:53:47.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MiServidor.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\BuscarServidor\\MiServidor.cs",
+              "RelativeDocumentMoniker": "BuscarServidor\\MiServidor.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\BuscarServidor\\MiServidor.cs",
+              "RelativeToolTip": "BuscarServidor\\MiServidor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T12:06:13.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CapaDatos",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\CapaDatos.csproj",
+              "RelativeDocumentMoniker": "CapaDatos\\CapaDatos.csproj",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\CapaDatos.csproj",
+              "RelativeToolTip": "CapaDatos\\CapaDatos.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-14T12:04:08.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Formularios",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\Formularios.csproj",
+              "RelativeDocumentMoniker": "Formularios\\Formularios.csproj",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\Formularios.csproj",
+              "RelativeToolTip": "Formularios\\Formularios.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-14T12:03:48.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Entidades",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Entidades.csproj",
+              "RelativeDocumentMoniker": "Entidades\\Entidades.csproj",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Entidades.csproj",
+              "RelativeToolTip": "Entidades\\Entidades.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-14T12:03:53.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BuscarServidor",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\BuscarServidor\\BuscarServidor.csproj",
+              "RelativeDocumentMoniker": "BuscarServidor\\BuscarServidor.csproj",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\BuscarServidor\\BuscarServidor.csproj",
+              "RelativeToolTip": "BuscarServidor\\BuscarServidor.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-14T12:03:28.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmAltaLocalidad.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmAltaLocalidad.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmAltaLocalidad.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmAltaLocalidad.cs",
+              "RelativeToolTip": "Formularios\\FrmAltaLocalidad.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAawCAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T08:09:35.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmBorrarLocalidades.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmBorrarLocalidades.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmBorrarLocalidades.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmBorrarLocalidades.cs",
+              "RelativeToolTip": "Formularios\\FrmBorrarLocalidades.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCYAAAChAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T12:55:17.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmBorrarLocalidades.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmBorrarLocalidades.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmBorrarLocalidades.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmBorrarLocalidades.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FrmBorrarLocalidades.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T12:54:57.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmAltaLocalidad.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmAltaLocalidad.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmAltaLocalidad.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmAltaLocalidad.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FrmAltaLocalidad.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T12:15:13.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmAbandonadas.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmAbandonadas.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmAbandonadas.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmAbandonadas.cs",
+              "RelativeToolTip": "Formularios\\FrmAbandonadas.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAswD4AAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T12:05:18.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmAbandonadas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmAbandonadas.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmAbandonadas.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmAbandonadas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FrmAbandonadas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T12:05:12.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FrmConsultas.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmConsultas.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.cs",
+              "RelativeToolTip": "Formularios\\FrmConsultas.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAgwDkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:52:23.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmProvincia.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmProvincia.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmProvincia.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmProvincia.cs",
+              "RelativeToolTip": "Formularios\\FrmProvincia.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAiwFoAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:04:15.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\Program.cs",
+              "RelativeDocumentMoniker": "Formularios\\Program.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\Program.cs",
+              "RelativeToolTip": "Formularios\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAD4vxIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:04:39.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\packages.config",
+              "RelativeDocumentMoniker": "Entidades\\packages.config",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\packages.config",
+              "RelativeToolTip": "Entidades\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-26T12:50:43.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Model1.Context.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Model1.Context.cs",
+              "RelativeDocumentMoniker": "Entidades\\Model1.Context.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Model1.Context.cs",
+              "RelativeToolTip": "Entidades\\Model1.Context.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswCUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:49:04.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Model1.Context.tt",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Model1.Context.tt",
+              "RelativeDocumentMoniker": "Entidades\\Model1.Context.tt",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Model1.Context.tt",
+              "RelativeToolTip": "Entidades\\Model1.Context.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-26T12:48:13.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Provincia.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Provincia.cs",
+              "RelativeDocumentMoniker": "Entidades\\Provincia.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Provincia.cs",
+              "RelativeToolTip": "Entidades\\Provincia.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA7wBwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:45:13.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Localidade.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Localidade.cs",
+              "RelativeDocumentMoniker": "Entidades\\Localidade.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Localidade.cs",
+              "RelativeToolTip": "Entidades\\Localidade.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAjwBcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:44:47.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Class1.cs",
+              "RelativeDocumentMoniker": "Entidades\\Class1.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Class1.cs",
+              "RelativeToolTip": "Entidades\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:37:52.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\App.config",
+              "RelativeDocumentMoniker": "CapaDatos\\App.config",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\App.config",
+              "RelativeToolTip": "CapaDatos\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-26T12:18:53.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\packages.config",
+              "RelativeDocumentMoniker": "CapaDatos\\packages.config",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\packages.config",
+              "RelativeToolTip": "CapaDatos\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-26T12:18:32.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Model.Context.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\Model.Context.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\Model.Context.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\Model.Context.cs",
+              "RelativeToolTip": "CapaDatos\\Model.Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:18:24.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Model.edmx.diagram",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\Model.edmx.diagram",
+              "RelativeDocumentMoniker": "CapaDatos\\Model.edmx.diagram",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\Model.edmx.diagram",
+              "RelativeToolTip": "CapaDatos\\Model.edmx.diagram",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-26T12:15:03.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Model.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\Model.Designer.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\Model.Designer.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\Model.Designer.cs",
+              "RelativeToolTip": "CapaDatos\\Model.Designer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:15:01.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Model1.tt",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Model1.tt",
+              "RelativeDocumentMoniker": "Entidades\\Model1.tt",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Entidades\\Model1.tt",
+              "RelativeToolTip": "Entidades\\Model1.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-26T12:09:54.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Model.Context.tt",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\Model.Context.tt",
+              "RelativeDocumentMoniker": "CapaDatos\\Model.Context.tt",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\Model.Context.tt",
+              "RelativeToolTip": "CapaDatos\\Model.Context.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-26T12:07:27.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Model.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\Model.edmx",
+              "RelativeDocumentMoniker": "CapaDatos\\Model.edmx",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\CapaDatos\\Model.edmx [Diagram1]",
+              "RelativeToolTip": "CapaDatos\\Model.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-26T12:02:23.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FrmMenu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmMenu.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmMenu.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmMenu.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FrmMenu.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:52:23.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FrmProvincia.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmProvincia.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmProvincia.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmProvincia.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FrmProvincia.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:52:23.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FrmConsultas.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.Designer.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmConsultas.Designer.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.Designer.cs",
+              "RelativeToolTip": "Formularios\\FrmConsultas.Designer.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAWwEsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:52:23.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmConsultas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmConsultas.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FrmConsultas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:52:23.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FrmMenu.cs",
+              "DocumentMoniker": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmMenu.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmMenu.cs",
+              "ToolTip": "C:\\Users\\maite\\Documents\\DAM\\segundo_dam\\Acceso a datos\\2.trimestre\\EFEstadoFormsAlumnado\\Formularios\\FrmMenu.cs",
+              "RelativeToolTip": "Formularios\\FrmMenu.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAWwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:52:23.411Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

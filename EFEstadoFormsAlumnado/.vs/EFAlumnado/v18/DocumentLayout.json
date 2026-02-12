@@ -1,0 +1,568 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|d:\\acceso a datos\\preparacion ex\u00E1men\\efestadoformsalumnado_eliamcarril\\efestadoformsalumnado\\formularios\\frmconsultas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmconsultas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\frmconsultas.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmconsultas.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\frmconsultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmconsultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\capadatos\\model.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\model.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\frmaltalocalidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmaltalocalidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\frmborrarlocalidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmborrarlocalidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\frmabandonadas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmabandonadas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\frmabandonadas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmabandonadas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\frmconsultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmconsultas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\capadatos\\gestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\gestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\entidades\\modeloestado.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:entidades\\modeloestado.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\frmprovincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmprovincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\frmprovincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmprovincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F32EA2A6-0B15-4994-B261-AA1C4C879770}|BuscarServidor\\BuscarServidor.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\buscarservidor\\miservidor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F32EA2A6-0B15-4994-B261-AA1C4C879770}|BuscarServidor\\BuscarServidor.csproj|solutionrelative:buscarservidor\\miservidor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\capadatos\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\entidades\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:entidades\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\entidades\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:entidades\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\capadatos\\model.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\model.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\capadatos\\model.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\model.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\capadatos\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{06FA9A16-38E9-4EA9-854E-4BA093219BF5}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\entidades\\modeloestado.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:entidades\\modeloestado.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\frmaltalocalidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmaltalocalidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\frmborrarlocalidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmborrarlocalidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\entidades\\localidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:entidades\\localidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\entidades\\provincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:entidades\\provincia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\entidades\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B64E8C9F-CB16-4115-81C3-3039E2BF4D5F}|Entidades\\Entidades.csproj|solutionrelative:entidades\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\formularios\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35B366A8-6500-487D-99D4-3F985175176C}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 44,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmConsultas.resx",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.resx",
+              "RelativeDocumentMoniker": "Formularios\\FrmConsultas.resx",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.resx",
+              "RelativeToolTip": "Formularios\\FrmConsultas.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-29T08:46:42.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmProvincia.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmProvincia.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmProvincia.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmProvincia.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FrmProvincia.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmProvincia.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmProvincia.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmProvincia.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmProvincia.cs",
+              "RelativeToolTip": "Formularios\\FrmProvincia.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ModeloEstado.Context.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\ModeloEstado.Context.cs",
+              "RelativeDocumentMoniker": "Entidades\\ModeloEstado.Context.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\ModeloEstado.Context.cs",
+              "RelativeToolTip": "Entidades\\ModeloEstado.Context.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwBYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmConsultas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmConsultas.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FrmConsultas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmAbandonadas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmAbandonadas.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmAbandonadas.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmAbandonadas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FrmAbandonadas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Model.Context.tt",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\CapaDatos\\Model.Context.tt",
+              "RelativeDocumentMoniker": "CapaDatos\\Model.Context.tt",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\CapaDatos\\Model.Context.tt",
+              "RelativeToolTip": "CapaDatos\\Model.Context.tt",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-19T09:12:43.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Model.Designer.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\CapaDatos\\Model.Designer.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\Model.Designer.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\CapaDatos\\Model.Designer.cs",
+              "RelativeToolTip": "CapaDatos\\Model.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\CapaDatos\\packages.config",
+              "RelativeDocumentMoniker": "CapaDatos\\packages.config",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\CapaDatos\\packages.config",
+              "RelativeToolTip": "CapaDatos\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-19T09:12:43.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\Class1.cs",
+              "RelativeDocumentMoniker": "Entidades\\Class1.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\Class1.cs",
+              "RelativeToolTip": "Entidades\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\CapaDatos\\App.config",
+              "RelativeDocumentMoniker": "CapaDatos\\App.config",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\CapaDatos\\App.config",
+              "RelativeToolTip": "CapaDatos\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAnwA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-19T09:12:43.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\App.config",
+              "RelativeDocumentMoniker": "Entidades\\App.config",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\App.config",
+              "RelativeToolTip": "Entidades\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAnwA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-19T11:19:13.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MiServidor.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\BuscarServidor\\MiServidor.cs",
+              "RelativeDocumentMoniker": "BuscarServidor\\MiServidor.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\BuscarServidor\\MiServidor.cs",
+              "RelativeToolTip": "BuscarServidor\\MiServidor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Gestion.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\CapaDatos\\Gestion.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\Gestion.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\CapaDatos\\Gestion.cs",
+              "RelativeToolTip": "CapaDatos\\Gestion.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAswGwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\App.config",
+              "RelativeDocumentMoniker": "Formularios\\App.config",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\App.config",
+              "RelativeToolTip": "Formularios\\App.config",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAnwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-19T11:28:36.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\packages.config",
+              "RelativeDocumentMoniker": "Formularios\\packages.config",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\packages.config",
+              "RelativeToolTip": "Formularios\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-19T11:29:08.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ModeloEstado.Context.tt",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\ModeloEstado.Context.tt",
+              "RelativeDocumentMoniker": "Entidades\\ModeloEstado.Context.tt",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\ModeloEstado.Context.tt",
+              "RelativeToolTip": "Entidades\\ModeloEstado.Context.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-19T09:12:43.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmAbandonadas.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmAbandonadas.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmAbandonadas.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmAbandonadas.cs",
+              "RelativeToolTip": "Formularios\\FrmAbandonadas.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmBorrarLocalidades.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmBorrarLocalidades.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmBorrarLocalidades.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmBorrarLocalidades.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FrmBorrarLocalidades.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmMenu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmMenu.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmMenu.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmMenu.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FrmMenu.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmAltaLocalidad.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmAltaLocalidad.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmAltaLocalidad.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmAltaLocalidad.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FrmAltaLocalidad.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FrmAltaLocalidad.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmAltaLocalidad.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmAltaLocalidad.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmAltaLocalidad.cs",
+              "RelativeToolTip": "Formularios\\FrmAltaLocalidad.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwCAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FrmBorrarLocalidades.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmBorrarLocalidades.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmBorrarLocalidades.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmBorrarLocalidades.cs",
+              "RelativeToolTip": "Formularios\\FrmBorrarLocalidades.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAG4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmConsultas.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmConsultas.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.cs",
+              "RelativeToolTip": "Formularios\\FrmConsultas.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAIBJwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\packages.config",
+              "RelativeDocumentMoniker": "Entidades\\packages.config",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\packages.config",
+              "RelativeToolTip": "Entidades\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-19T09:12:43.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Provincia.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\Provincia.cs",
+              "RelativeDocumentMoniker": "Entidades\\Provincia.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\Provincia.cs",
+              "RelativeToolTip": "Entidades\\Provincia.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA7wBwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Localidade.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\Localidade.cs",
+              "RelativeDocumentMoniker": "Entidades\\Localidade.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Entidades\\Localidade.cs",
+              "RelativeToolTip": "Entidades\\Localidade.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAjwBcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Model.Context.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\CapaDatos\\Model.Context.cs",
+              "RelativeDocumentMoniker": "CapaDatos\\Model.Context.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\CapaDatos\\Model.Context.cs",
+              "RelativeToolTip": "CapaDatos\\Model.Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmConsultas.Designer.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.Designer.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmConsultas.Designer.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmConsultas.Designer.cs",
+              "RelativeToolTip": "Formularios\\FrmConsultas.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FrmMenu.cs",
+              "DocumentMoniker": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmMenu.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmMenu.cs",
+              "ToolTip": "D:\\Acceso a Datos\\Preparacion Ex\u00E1men\\EFEstadoFormsAlumnado_EliamCarril\\EFEstadoFormsAlumnado\\Formularios\\FrmMenu.cs",
+              "RelativeToolTip": "Formularios\\FrmMenu.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAWwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T09:12:43.383Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 169,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
